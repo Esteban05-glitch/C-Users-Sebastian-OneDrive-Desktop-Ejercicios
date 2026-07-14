@@ -389,7 +389,6 @@ const installBtn = document.getElementById("installBtn");
 window.addEventListener('beforeinstallprompt', (e) => {
   e.preventDefault();
   deferredPrompt = e;
-  installBtn.hidden = false;
 });
 
 if(installBtn) {
@@ -398,9 +397,11 @@ if(installBtn) {
       deferredPrompt.prompt();
       const { outcome } = await deferredPrompt.userChoice;
       if (outcome === 'accepted') {
-        installBtn.hidden = true;
+        installBtn.style.display = 'none';
       }
       deferredPrompt = null;
+    } else {
+      alert("Tu navegador ya ha instalado la aplicación, o debes instalarla manualmente desde el menú de opciones de tu navegador (ej. 'Añadir a la pantalla de inicio').");
     }
   });
 }
