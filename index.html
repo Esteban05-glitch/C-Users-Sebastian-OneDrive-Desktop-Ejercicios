@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generador de Rutinas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <div class="header-top">
+          <h1>Generador de Rutinas</h1>
+          <button type="button" id="themeToggle" class="theme-toggle" aria-label="Cambiar tema">🌙 Modo oscuro</button>
+        </div>
+        <p>Elige si quieres entrenar o estudiar y crea una lista aleatoria en minutos.</p>
+      </header>
+
+      <form id="routine-form" class="card">
+        <div class="field">
+          <label for="typeSelect">Tipo</label>
+          <select id="typeSelect">
+            <option value="ejercicio">Ejercicio</option>
+            <option value="estudio">Estudio</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="timeSelect">Tiempo disponible</label>
+          <select id="timeSelect">
+            <option value="15">15 minutos</option>
+            <option value="30">30 minutos</option>
+            <option value="45">45 minutos</option>
+            <option value="60">60 minutos</option>
+            <option value="90">90 minutos</option>
+          </select>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Generar rutina</button>
+          <button type="button" id="randomizeBtn">Probar otra</button>
+          <button type="button" id="saveFavoriteBtn">Guardar en favoritos</button>
+        </div>
+      </form>
+
+      <section class="card results" aria-live="polite">
+        <h2 id="resultTitle">Tu rutina aparecerá aquí</h2>
+        <ul id="tasksList"></ul>
+        <p id="summary"></p>
+      </section>
+
+      <section class="card loaded-favorite" aria-live="polite">
+        <h2 id="loadedTitle">Rutina favorita cargada</h2>
+        <ul id="loadedTasksList"></ul>
+        <p id="loadedSummary">Selecciona una rutina guardada para verla aquí.</p>
+      </section>
+
+      <section class="card favorites">
+        <div class="favorites-header">
+          <h2>Favoritos</h2>
+          <button type="button" id="clearFavoritesBtn" class="secondary">Limpiar</button>
+        </div>
+        <p id="favoritesEmpty">Aún no guardaste ninguna rutina.</p>
+        <ul id="favoritesList"></ul>
+      <section class="card chat-section">
+        <h2>Asistente de IA</h2>
+        <div id="chatMessages" class="chat-messages">
+          <div class="message ai">¡Hola! Soy tu asistente de IA. ¿En qué puedo ayudarte con tu rutina hoy?</div>
+        </div>
+        <form id="chatForm" class="chat-form">
+          <input type="text" id="chatInput" placeholder="Pregúntame algo sobre tu rutina..." required />
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
