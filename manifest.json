@@ -1,0 +1,21 @@
+{
+  "name": "Generador de Rutinas",
+  "short_name": "Rutinas IA",
+  "description": "Crea rutinas de ejercicio o estudio con ayuda de Inteligencia Artificial.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
